@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#0b0e14">
+    <meta name="description" content="Pilot dossier for Kai “Volt” Tanaka, Apex Class driver of the Hypercup Pro series.">
+    <title>KAI "VOLT" TANAKA - APEX CLASS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chivo:ital,wght@0,400;0,600;0,700;1,400&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./normalize.css">
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <nav class="hud-nav" aria-label="Pilot navigation">
+          <a class="nav-back" href="#" aria-label="Go back">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M15 4 7 12l8 8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+
+          <ul class="nav-readouts">
+            <li class="readout">
+              <span class="readout-value">84.5K</span>
+            </li>
+            <li class="readout">
+              <span class="readout-value">1.240</span>
+            </li>
+            <li class="readout readout--level">
+              <span class="readout-value">LV.48</span>
+            </li>
+          </ul>
+
+          <div class="nav-tools">
+            <button class="nav-tool" type="button" aria-label="Toggle volume" aria-pressed="true">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M4 9v6h4l5 4V5L8 9H4Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                <path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a9 9 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+            </button>
+            <button class="nav-avatar" type="button" aria-label="Open pilot profile">KT</button>
+          </div>
+        </nav>
+      </header>
+
+      <article class="pilot-card" aria-labelledby="pilot-name">
+        <div class="card-inner">
+          <header class="card-strip">
+            <p class="status-live"><span class="status-dot" aria-hidden="true"></span>Link active</p>
+            <p class="os-code">NK-OS <span>//</span> V.9.4</p>
+            <p class="series-tag">Hypercup pro</p>
+          </header>
+
+          <div class="card-hero">
+            <img class="portrait" src="./assets/male.png" alt="Portrait of Kai Tanaka, the pilot known as Volt" decoding="async">
+            <div class="hero-tint" aria-hidden="true"></div>
+            <div class="hero-grid" aria-hidden="true"></div>
+            <div class="hero-veil" aria-hidden="true"></div>
+
+            <div class="hero-top">
+              <div class="pilot-rank">
+                <div class="ovr" aria-label="Overall rating 96">
+                  <span class="ovr-label">Ovr</span>
+                  <span class="ovr-value">96</span>
+                </div>
+                <p class="apex-class">Apex class</p>
+              </div>
+            </div>
+
+            <div class="identity">
+              <ul class="tags">
+                <li class="tag tag--volt">S-Rank</li>
+                <li class="tag">Lvl.84 Syndicate</li>
+                <li class="tag">Apex Drifter</li>
+              </ul>
+              <h1 id="pilot-name" class="identity-name">
+                <span class="first-name">Kai</span>
+                <span class="aka">“Volt”</span>
+              </h1>
+              <p class="identity-family">Tanaka</p>
+              <p class="epithet">The Ghost of Neo-Kioto</p>
+            </div>
+
+            <div class="lines">
+                <div class="horizontal-line horizontal-line--volt" aria-hidden="true"></div>
+                <div class="horizontal-line horizontal-line--gray" aria-hidden="true"></div>
+                <div class="horizontal-line horizontal-line--gray" aria-hidden="true"></div>
+                <div class="horizontal-line horizontal-line--cyan" aria-hidden="true"></div>
+                <div class="horizontal-line horizontal-line--gray" aria-hidden="true"></div>
+                <div class="horizontal-line horizontal-line--volt" aria-hidden="true"></div>
+                <div class="vertical-text">DRIFT-SPEC</div>
+            </div>
+
+          </div>
+
+          <figure class="radio">
+            <blockquote lang="es">“Si parpadeas al entrar en la horquilla, te vas a estrellar.”</blockquote>
+          </figure>
+        </div>
+      </article>
+    </main>
+  </body>
+</html>
